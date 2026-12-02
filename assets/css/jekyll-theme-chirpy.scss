@@ -25,3 +25,21 @@ article > header .preview-img {
     object-fit: contain;
   }
 }
+
+.table-wrapper > table.radar-lidar-comparison {
+  width: 100%;
+  table-layout: fixed;
+
+  th,
+  td {
+    padding-inline: 0.65rem;
+    white-space: normal;
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+    vertical-align: top;
+  }
+
+  th:first-child {
+    width: 22%;
+  }
+}

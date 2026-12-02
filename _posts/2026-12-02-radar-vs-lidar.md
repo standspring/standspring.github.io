@@ -26,6 +26,7 @@ image:
 | 색상·반사 강도 | 색상 정보 없이 전파의 반사 강도를 얻음 | 레이저 반사 강도나 반사율로 명암처럼 시각화할 수 있음. 가시광 색상은 별도 RGB 센서 필요 |
 | 비용·장착 | 대체로 비용이 낮고 소형화에 유리. 전파가 통과하는 범퍼 뒤에 장착 가능 | 광학계가 비용과 장착 위치에 영향을 줌. 전조등이나 앞유리 뒤에 넣는 소형 제품도 있음 |
 | 주행 활용 예 | 앞차와의 차간거리 제어 | 차량 외곽과 가드레일의 3D 형상 파악 |
+{: .radar-lidar-comparison }
 
 비용과 크기는 요구 성능과 제품 설계에 따라 달라진다. [Texas Instruments의 센서 비용 비교](https://www.ti.com/document-viewer/lit/html/swra841) · [Texas Instruments의 범퍼 장착 사례](https://www.ti.com/lit/wp/spry315/spry315.pdf) · [Hesai의 소형 라이다 장착 사례](https://www.hesaitech.com/product/atx/)
 
