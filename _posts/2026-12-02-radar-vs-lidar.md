@@ -17,7 +17,12 @@ image:
 
 레이더(Radar)의 전파와 라이다(LiDAR)의 레이저 빛은 둘 다 전자기파다. **전파**는 전자기파의 주파수 대역을 가리킨다. **레이저**는 빛을 만들어 내는 방식과 그렇게 만들어진 빛을 가리킨다. 라이다에는 보통 눈에 보이지 않는 근적외선 레이저를 쓴다. [Ouster의 라이다 파장 설명](https://ouster.com/insights/what-is-lidar)
 
-공기 중에서 두 신호는 거의 같은 속도로 이동한다. 파장은 주파수가 높을수록 짧아진다. 예를 들어 **77 GHz 차량용 레이더의 파장은 약 3.9 mm**이고, **905 nm 라이다의 파장은 약 0.0009 mm**다. 이 예에서는 전파의 파장이 약 **4,300배** 길다. [Texas Instruments의 77 GHz 레이더 설명](https://www.ti.com/document-viewer/lit/html/SSZT916/GUID-4D7C44DE-68F4-4EFE-8875-8712E71F6F8D) · [Ouster의 905 nm 라이다 사양](https://ouster.com/products/hardware/vlp-16)
+**GHz(기가헤르츠)는 주파수 단위**로 1초에 몇 번 진동하는지를 나타낸다. **nm(나노미터)는 길이 단위**로, 여기서는 파장의 길이를 나타낸다. 두 신호의 파장을 비교하려면 같은 길이 단위로 맞추면 된다.
+
+- **레이더의 주파수 77 GHz → 파장 약 3.89 mm.** 공기 중에서 신호가 이동하는 속도를 진공에서의 빛의 속도인 299,792,458 m/s로 근사할 수 있다. 이 속도를 주파수인 77 × 10⁹ Hz로 나누면 파장은 약 0.00389 m, 즉 3.89 mm다. [Texas Instruments의 77 GHz 레이더 설명](https://www.ti.com/document-viewer/lit/html/SSZT916/GUID-4D7C44DE-68F4-4EFE-8875-8712E71F6F8D)
+- **라이다의 파장 905 nm → 0.000905 mm.** 1 mm는 1,000,000 nm이므로 905를 1,000,000으로 나눈다. [Ouster의 905 nm 라이다 사양](https://ouster.com/products/hardware/vlp-16)
+
+같은 단위로 나누면 3.89 mm ÷ 0.000905 mm ≈ 4,300이다. 이 예에서 **레이더의 파장이 라이다보다 약 4,300배 길다.**
 
 신호를 내보내는 장치의 크기가 같다면 파장이 짧을수록 빔을 좁게 만들기 쉽다. 라이다는 좁은 레이저 빔으로 여러 방향의 거리를 재서 앞차나 가드레일의 표면을 촘촘히 샘플링할 수 있다. 빔의 폭과 실제로 구분할 수 있는 물체의 크기는 렌즈나 안테나의 설계에도 달려 있다. [Texas Instruments의 파장과 안테나 크기 비교](https://www.ti.com/document-viewer/lit/html/SSZT916/GUID-4D7C44DE-68F4-4EFE-8875-8712E71F6F8D) · [Waymo의 라이다 스캔 설명](https://waymo.com/waymo-driver/)
 
