@@ -13,9 +13,17 @@ image:
 
 앞차가 30m 떨어져 있다는 정보만으로는 두 차 사이가 좁아지고 있는지 알 수 없다. 커브에서는 가드레일이 얼마나 먼지와 어느 방향으로 휘어 있는지도 서로 다른 정보다. **레이더는 전파로 거리와 접근 속도를 측정하는 데 강하고, 라이다는 레이저로 표면을 촘촘히 샘플링해 형상을 파악하는 데 강하다.** 두 센서 모두 자신이 보낸 신호의 반사를 이용한다.
 
+## 전파와 레이저는 어떻게 다를까
+
+레이더(Radar)의 전파와 라이다(LiDAR)의 레이저 빛은 둘 다 전자기파다. **전파**는 전자기파의 주파수 대역을 가리킨다. **레이저**는 빛을 만들어 내는 방식과 그렇게 만들어진 빛을 가리킨다. 라이다에는 보통 눈에 보이지 않는 근적외선 레이저를 쓴다. [Ouster의 라이다 파장 설명](https://ouster.com/insights/what-is-lidar)
+
+공기 중에서 두 신호는 거의 같은 속도로 이동한다. 파장은 주파수가 높을수록 짧아진다. 예를 들어 **77 GHz 차량용 레이더의 파장은 약 3.9 mm**이고, **905 nm 라이다의 파장은 약 0.0009 mm**다. 이 예에서는 전파의 파장이 약 **4,300배** 길다. [Texas Instruments의 77 GHz 레이더 설명](https://www.ti.com/document-viewer/lit/html/SSZT916/GUID-4D7C44DE-68F4-4EFE-8875-8712E71F6F8D) · [Ouster의 905 nm 라이다 사양](https://ouster.com/products/hardware/vlp-16)
+
+신호를 내보내는 장치의 크기가 같다면 파장이 짧을수록 빔을 좁게 만들기 쉽다. 라이다는 좁은 레이저 빔으로 여러 방향의 거리를 재서 앞차나 가드레일의 표면을 촘촘히 샘플링할 수 있다. 빔의 폭과 실제로 구분할 수 있는 물체의 크기는 렌즈나 안테나의 설계에도 달려 있다. [Texas Instruments의 파장과 안테나 크기 비교](https://www.ti.com/document-viewer/lit/html/SSZT916/GUID-4D7C44DE-68F4-4EFE-8875-8712E71F6F8D) · [Waymo의 라이다 스캔 설명](https://waymo.com/waymo-driver/)
+
 ## 같은 반사 신호에서 거리를 재는 방법
 
-레이더(Radar)는 전파를, 라이다(LiDAR)는 레이저 빛을 보낸다. 둘 다 전자기파다. 펄스를 쓰는 거리 측정에서는 신호가 물체에 닿아 되돌아오는 시간에 전파 속도를 곱한 뒤 2로 나눈다. 시간에는 왕복 경로가 들어 있기 때문이다. 공기 중에서 왕복 시간이 약 200ns라면, 거리는 약 30m다. [NOAA의 펄스 라이다 설명](https://oceanservice.noaa.gov/facts/lidar.html)
+펄스를 쓰는 거리 측정에서는 신호가 물체에 닿아 되돌아오는 시간에 전파 속도를 곱한 뒤 2로 나눈다. 시간에는 왕복 경로가 들어 있기 때문이다. 공기 중에서 왕복 시간이 약 200ns라면, 거리는 약 30m다. [NOAA의 펄스 라이다 설명](https://oceanservice.noaa.gov/facts/lidar.html)
 
 자동차에서 흔히 쓰는 **FMCW 레이더**는 송신 주파수를 짧은 시간 동안 일정한 기울기로 바꾼다. 반사 신호가 돌아왔을 때는 현재 송신 주파수와 차이가 생긴다. 신호의 지연이 그 차이에 반영되며, 여러 번의 주파수 스윕을 함께 처리해 거리와 도플러에 따른 속도 성분을 구분할 수 있다. 여러 수신 안테나에서 얻은 신호를 비교하면 물체의 방향도 추정할 수 있다. [Texas Instruments의 FMCW 레이더 원리](https://dev.ti.com/tirex/explore/content/radar_academy_3_10_00_1/_build_radar_academy_3_10_00_1/source/introduction/fundamentals.html)
 
