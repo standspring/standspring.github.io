@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="306" viewBox="0 0 700 306" role="img" aria-labelledby="title desc">
+  <title id="title">확장 관계</title>
+  <desc id="desc">쿠폰 사용을 요청하면 쿠폰 적용이 주문 결제의 결제 금액 확정 전 확장 지점에 삽입된다.</desc>
+  <rect width="700" height="306" rx="24" fill="#fbf4e3"/>
+  <g stroke="#272c29" stroke-width="3">
+    <ellipse cx="140" cy="111" rx="105" ry="45" fill="#f9e5a3"/>
+    <ellipse cx="544" cy="111" rx="132" ry="76" fill="#cfe9e2"/>
+    <path d="M413 111H675" stroke-width="2"/>
+    <path d="M246 111H410" fill="none" stroke-dasharray="9 7"/>
+    <path d="m397 101 13 10-13 10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M329 111V198" fill="none" stroke-width="2" stroke-dasharray="4 5"/>
+    <path d="M162 199H517L536 218V276H162Z" fill="#fffaf0" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M517 199V218H536" fill="none" stroke-width="2"/>
+  </g>
+  <g fill="#242824" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" font-size="25" font-weight="700" text-anchor="middle">
+    <text x="140" y="119">쿠폰 적용</text>
+    <text x="544" y="92">주문 결제</text>
+    <text x="329" y="88" fill="#176860">«extend»</text>
+    <text x="544" y="134" font-size="18" font-weight="600">extension points</text>
+    <text x="544" y="160" font-size="22">결제 금액 확정 전</text>
+    <text x="349" y="246" font-size="24">{고객이 쿠폰 사용을 요청함}</text>
+  </g>
+</svg>

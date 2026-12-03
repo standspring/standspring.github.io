@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="196" viewBox="0 0 700 196" role="img" aria-labelledby="title desc">
+  <title id="title">포함 관계</title>
+  <desc id="desc">주문 결제에서 결제 금액 검증으로 include 점선 화살표가 향한다.</desc>
+  <rect width="700" height="196" rx="24" fill="#fbf4e3"/>
+  <g stroke="#272c29" stroke-width="3">
+    <ellipse cx="145" cy="100" rx="114" ry="50" fill="#fffaf0"/>
+    <ellipse cx="555" cy="100" rx="114" ry="50" fill="#cfe9e2"/>
+    <path d="M260 100H439" fill="none" stroke-dasharray="9 7"/>
+    <path d="m426 90 13 10-13 10" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g fill="#242824" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" font-size="25" font-weight="700" text-anchor="middle">
+    <text x="145" y="108">주문 결제</text>
+    <text x="555" y="108">결제 금액 검증</text>
+    <text x="350" y="77" fill="#176860">«include»</text>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="258" viewBox="0 0 700 258" role="img" aria-labelledby="title desc">
+  <title id="title">일반화 관계</title>
+  <desc id="desc">카드로 결제와 계좌이체로 결제에서 시작한 두 실선이 주문 결제를 가리키는 하나의 빈 삼각형으로 모인다.</desc>
+  <rect width="700" height="258" rx="24" fill="#fbf4e3"/>
+  <g stroke="#272c29" stroke-width="3" stroke-linejoin="round">
+    <ellipse cx="350" cy="63" rx="111" ry="42" fill="#cfe9e2"/>
+    <ellipse cx="181" cy="196" rx="119" ry="42" fill="#fffaf0"/>
+    <ellipse cx="519" cy="196" rx="119" ry="42" fill="#fffaf0"/>
+    <path d="M181 153V136H519V153M350 136V122" fill="none"/>
+    <path d="m350 106 13 16h-26Z" fill="#fbf4e3"/>
+  </g>
+  <g fill="#242824" font-family="'Malgun Gothic','Apple SD Gothic Neo','Noto Sans CJK KR',sans-serif" font-size="25" font-weight="700" text-anchor="middle">
+    <text x="350" y="71">주문 결제</text>
+    <text x="181" y="204">카드로 결제</text>
+    <text x="519" y="204">계좌이체로 결제</text>
+  </g>
+</svg>
