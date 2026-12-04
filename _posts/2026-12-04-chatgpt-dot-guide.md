@@ -41,6 +41,14 @@ Dot은 새 메시지가 없어도 허용된 연결 앱에서 정보를 읽고, �
 
 등록한 일정과 알림 설정은 **Scheduled**에서 확인한다. 진행 상황이나 결과는 Dot 프로필의 **Activity**에서 해당 작업을 열어 볼 수 있다. Dot 프로필의 **Pause**는 현재 메인 작업을 멈춘다. 위임된 작업은 **Activity**에서, 앞으로 실행될 반복 작업은 **Scheduled**에서 각각 중지한다. [ChatGPT Learn 반복 작업 안내](https://learn.chatgpt.com/docs/dots/tasks-and-memory#recurring-tasks) · [ChatGPT Learn 작업 중지 안내](https://learn.chatgpt.com/docs/dots/controls#stop-work)
 
+## 다음 주에 겹치는 회의 찾기
+
+다음 주 일정을 정리할 때 Dot에 겹치는 회의와 옮길 만한 시간대를 찾아 달라고 할 수 있다. 먼저 ChatGPT의 **Plugins**에서 사용할 캘린더가 연결되어 있고 일정 조회 권한이 있는지 확인한다. [OpenAI Dot 시작 가이드](https://help.openai.com/en/articles/20001530-getting-started-with-your-dot) · [ChatGPT 12월 2일 릴리스 노트](https://help.openai.com/en/articles/6825453-chatgpt-release-notes)
+
+> 연결된 업무 캘린더에서 다음 주 월요일부터 금요일까지 시간이 겹치는 회의를 찾아줘. 한국 시간으로 각 회의의 이름과 시작·종료 시간, 실제로 겹치는 구간을 적어줘. 겹친 회의 중 짧은 쪽을 옮길 수 있도록, 같은 날 오전 9시부터 오후 6시 사이에 내 캘린더가 비어 있는 시간대를 최대 두 개 제안해 줘. 캘린더는 조회까지만 하고 결과는 이 대화에 남겨 줘.
+
+예를 들어 화요일 **팀 주간회의(10:00~10:30)**와 **고객 미팅(10:20~11:00)**이 있다면, 결과에는 **10:20~10:30에 10분 겹침**과 팀 주간회의를 옮길 후보 시간인 **11:30~12:00**이 표시될 수 있다. 후보 시간은 내 캘린더 기준이다. 회의 시간을 바꾸기 전에는 참석자도 가능한지 확인한다.
+
 ## 모델 개선 설정, 앱 연결, 기억 삭제
 
 | 하고 싶은 일 | 확인할 설정과 적용 범위 |
