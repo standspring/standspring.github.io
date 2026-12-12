@@ -1,0 +1,9 @@
+Use case: illustration-story. One landscape 3:2 hero for a finished Korean introductory computer-science blog about P vs NP. Warm off-white textured paper, black handwritten fineliner, teal marker, restrained yellow highlights, generous safe margins, readable Korean.
+Title exact "P와 NP, 무엇이 다를까?"
+Concrete center scene: on left a hand sorts a stack of candidate route cards, two crossed out, labelled "답 찾기". On right a magnifying glass inspects a single route card "0 → 1 → 3 → 4 → 2", labelled "후보 검증". No map needed, no invented graph edges.
+Two simple note cards below scene, left "P: 다항시간에 결정", right "NP: 증거를 다항시간에 검사". Important: P is contained in NP, they are NOT disjoint classes. At bottom clearly show mathematical statement "P ⊆ NP" and the separate open question "P = NP ?" with short Korean word "미해결". Do not draw disjoint P/NP circles, no claim P≠NP proven, no success badge declaring a solution, no watermark, no fake screenshot. Keep the open question prominent and accessible to beginners.
+
+Targeted edit after visual review:
+Edit the displayed hero precisely, preserving title, paper palette, hands, route tickets, magnifying glass and the two bottom mathematical statements.
+Remove BOTH middle definition placards "P: 다항시간에 결정" and "NP: 증거를 다항시간에 검사". Their placement under the search/verification scenes could misleadingly label this specific Hamiltonian search as known to be in P. In their place put ONE centered short question over two lines, verbatim "빨리 검사할 수 있으면," then "빨리 풀 수도 있을까?"
+Remove the long line starting "중요:" entirely to reduce clutter. Remove the little person in the bottom right. Keep bottom statements "P ⊆ NP" and "P = NP ? 미해결" clearly and accurately. No new claims or graphics, full margins. Retain route tickets exactly and their red crosses.

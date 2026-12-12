@@ -1,0 +1,5 @@
+Use case: infographic-diagram. One landscape 3:2 Korean computer science blog illustration. Warm cream paper, black pen sketchnote, teal marker, soft yellow highlights, big readable Korean text, uncluttered exact arrows.
+Title exact "A를 B로 바꾸면, B 풀이로 A도 푼다".
+Concrete tabletop scene of a paper-processing machine on a conveyor. Far left a paper labelled "A의 입력". It goes via a left-to-right arrow into a compact mechanical paper-converter labelled "다항시간 변환". Output paper is labelled "B의 입력". That paper travels rightward into a separate machine labelled "B 풀이 알고리즘". Far right output ticket labelled "A의 예/아니요".
+Below converter put "예/아니요가 보존됨". At bottom equation exact "A ≤p B". Under equation short note exact "B를 빨리 풀면 A도 빨리 푼다".
+All flow arrows LEFT TO RIGHT A -> conversion -> B -> answer. Never reverse reduction direction, never claim A solver solves B. These are conceptual machines, not fake screenshots. Do not add any P=NP proof claim, no watermark. Keep lettering within safe margins.
