@@ -1,0 +1,6 @@
+Use case: infographic-diagram. Landscape 3:2 explanatory illustration for a Korean Linux cgroup v2 blog. Warm cream paper texture, black fineliner, teal marker, soft yellow highlighter, spacious readable Korean handwriting.
+Title exact "프로세스를 묶어 자원을 관리한다".
+Concrete scene: a single Linux server chassis with ONE shared kernel resource panel at bottom labelled "하나의 Linux 커널". Above it a large filing shelf labelled "상위 cgroup" contains TWO separate open folders. Left folder label "web 그룹" contains exactly two process cards "프로세스 A", "프로세스 B". Right folder "batch 그룹" contains two cards "프로세스 C", "프로세스 D". The grouping shows a tree with both folders under the same parent, not separate virtual machines.
+Shared bottom resource panel has three clearly distinct gauges labelled "CPU 시간", "메모리", "태스크 수". Thin teal resource-management lines connect each folder to the shared panel. No fixed numeric allocation, no dedicated CPU core claims.
+Bottom short note exact "자식 그룹도 상위 한도의 영향을 받음".
+Emphasize controllers account and control resources for GROUPS of processes. Do not depict namespaces, separate kernels, containers as required, guaranteed reservations, or network bandwidth claims. No fake terminal screenshot, watermark or cropped labels.

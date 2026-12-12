@@ -1,0 +1,4 @@
+Use case: illustration-story. Create one landscape 3:2 hero for a finished Korean Linux cgroup v2 article. Warm cream paper, black fineliner, teal marker, restrained yellow highlights, large Korean handwriting, ample margins.
+Title exact "cgroup, 프로세스를 묶어 관리하기".
+Concrete center scene: ONE Linux server cabinet with an open folder labelled "프로세스 그룹" holding three small generic process cards. Next to folder a control panel with three dials labelled "CPU 시간", "메모리", "태스크 수", connected to the folder. One shared kernel plate beneath everything labelled "Linux 커널". No separate kernel per process and no VM imagery.
+Bottom two short reminders exactly "v2는 통합 계층" and "설정과 사용량을 함께 확인". Small label "systemd" on a manager clipboard outside the kernel, indicating user-space management, not a replacement kernel. No fake terminal, no performance success claims, no guaranteed CPU reservation, no watermark. Show manageable group controls rather than a wall of text.

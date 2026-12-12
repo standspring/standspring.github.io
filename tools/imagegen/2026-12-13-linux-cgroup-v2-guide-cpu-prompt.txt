@@ -1,0 +1,5 @@
+Use case: infographic-diagram. Landscape 3:2 Korean Linux cgroup v2 technical blog body illustration. Warm cream textured paper, black pen, teal marker, restrained yellow highlight, spacious readable lettering.
+Title exact "CPU 50%는 그룹 전체의 시간 예산".
+Concrete tabletop budgeting scene: ONE folder labelled "같은 cgroup" contains two worker process cards labelled "작업 A" and "작업 B". A contributes a CPU-time receipt "30 ms", B contributes a receipt "20 ms". Both receipts go into ONE shared accounting tray labelled "합계 50 ms". A large period clock beside the tray is labelled "주기 100 ms". Above shared tray a budget card reads "cpu.max = 50000 100000". All units are CPU time, quota and period are microseconds in cpu.max, receipts milliseconds. Show exact relation 30+20=50 clearly.
+Bottom note exact "프로세스마다 50%가 아님" and second short note "특정 코어 고정도 아님".
+This is a conceptual budget example, not a measured benchmark. No CPU core pinned to a process, no guarantee of reserved capacity, no per-process 50 ms quota, no invented graph or terminal UI. Avoid long paragraphs and watermarks.
