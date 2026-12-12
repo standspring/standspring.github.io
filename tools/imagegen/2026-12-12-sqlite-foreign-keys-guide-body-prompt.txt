@@ -1,0 +1,6 @@
+Use case: infographic-diagram. One landscape 3:2 body illustration for Korean SQLite technical blog. Warm cream textured paper, black fineliner handwritten sketchnote, teal marker, restrained yellow highlight, very readable short Korean labels, full margins.
+Title exact "외래 키 선언과 검사 활성화는 별개"
+Two matched side-by-side concrete desk scenes, identical database contents and same incoming order. Each desk has customer registry visibly with ONE customer card "고객 1", and an incoming order paper "주문 101" with "고객 999". No customer 999 exists. Both scenes label the schema "REFERENCES".
+Left heading "검사 OFF": incoming order paper is filed in an orders tray, yellow note "저장됨".
+Right heading "검사 ON": order paper remains OUTSIDE the tray blocked by teal inspection stamp, yellow note "IntegrityError". Registry with customer 1 stays unchanged. Show no database corruption or deleted customer. Bottom note exact "연결을 열 때 켜고, 값 1 확인".
+Do not suggest ON repairs existing records. Avoid technical long code, fake UI, giant flowchart boxes, extra names, clipped text, watermarks. Keep relation of missing customer 999 visually obvious.
