@@ -1,0 +1,6 @@
+Use case: infographic-diagram. Landscape 3:2 Korean Python blog body illustration. Warm off-white paper, black fineliner, teal marker, soft yellow highlights, large readable lettering, full margins.
+Title exact "같은 제너레이터는 처음으로 돌아가지 않는다".
+Two sequential concrete scenes of the SAME one-way dispenser labelled "g". Scene 1 left, heading "첫 번째 순회": dispenser releases exactly three number cards "10", "20", "30" into a tray labelled "합계 60". There is a forward-only arrow from scene 1 to scene 2, representing passage of time of the same generator object.
+Scene 2 right, heading "두 번째 순회": the same g dispenser is now empty, no number cards, tray labelled "합계 0". Small label "이미 소진됨". Do NOT imply original list is deleted or that summation erased a separate source list.
+Bottom exact note "새로 호출하거나, 미리 리스트로 보관".
+Use a concrete machine and cards, not a box-only flowchart; no fake editor screenshots, watermarks, invented extra numbers, or wrong rewind arrow. Keep text sparse.

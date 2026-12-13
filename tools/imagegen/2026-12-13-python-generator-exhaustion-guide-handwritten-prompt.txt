@@ -1,0 +1,5 @@
+Use case: illustration-story. One landscape 3:2 hero for a finished Korean Python article about exhausted generators and repeat iteration. Warm cream textured paper, black fineliner, teal marker, restrained yellow accents, sparse readable Korean labels, full margins.
+Title exact "제너레이터, 두 번 읽으면 왜 비어 있을까?"
+Three concrete desk objects side by side, NOT a box-only chart. Left an empty one-way number-card dispenser labelled "소진된 g", with a tray labelled "다시 읽으면 빈 결과". Center a fresh dispenser with a small tag "새 객체", producing cards "10", "20", "30", labelled "함수 새로 호출". Right a neat index-card binder containing cards "10", "20", "30", labelled "처음에 리스트로 보관", with a small repeat-reading curved arrow around the binder (NOT around the exhausted generator).
+Bottom short reminder exact "소비한 값은 자동으로 되돌아오지 않음".
+No claim that creating a new generator always rewinds an external data source. No memory benchmark, fake terminal UI, extra numbers, watermarks, or clipped Korean. Convey stateful one-way consumption versus cached results.
