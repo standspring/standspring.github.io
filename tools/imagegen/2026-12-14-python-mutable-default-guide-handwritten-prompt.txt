@@ -1,0 +1,5 @@
+Use case: illustration-story. One landscape 3:2 hero for a finished Korean Python article about mutable default arguments. Warm cream paper texture, black fineliner, teal marker, restrained yellow highlights, big legible Korean, spacious safe margins.
+Title exact "기본 인자 [], 왜 값이 쌓일까?"
+Concrete stationery desk scene: on left ONE basket labelled "공유된 기본 리스트" contains cards "pen", "cup"; two small call tickets point into this same basket. On right TWO separate smaller baskets, one with ONLY "pen", one with ONLY "cup", beneath a header "None 검사 후 새 리스트". Keep left final shared state distinct from right independent calls with omitted arguments.
+Small bottom reminder exact "객체를 언제 만드는지 확인".
+Another small tag "dataclass: default_factory=list" on an index card at bottom; do not connect to caller-provided lists or imply copying. No fake code editor screenshot, no fabricated benchmark, no watermark, no cropped labels. Avoid a long wall of code or irrelevant characters.

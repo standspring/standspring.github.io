@@ -1,0 +1,7 @@
+Use case: infographic-diagram. One landscape 3:2 illustration for a Korean Python beginner blog. Warm off-white paper texture, black fineliner, teal marker, restrained yellow highlighter, large legible Korean, full margins.
+Title exactly "기본값 []는 호출마다 새로 생기지 않는다".
+Two matched concrete stationery desk scenes.
+LEFT heading "items=[]". Two call tickets "첫 호출: pen" and "둘째 호출: cup" BOTH point to ONE shared basket labelled "같은 리스트". That single basket contains exactly two cards "pen", "cup". Show this as the state AFTER both calls, not two separate baskets. Small note "정의할 때 한 번 생성".
+RIGHT heading "items=None". Same two call tickets "첫 호출: pen", "둘째 호출: cup". First ticket points only to its own basket with ONE "pen" card. Second ticket points only to another separate basket with ONE "cup" card. Label "호출 안에서 새 리스트". Do not connect these two baskets to each other.
+Bottom short note "공유할 상태인지, 새로 만들 상태인지 구분".
+Do not imply passing None copies a caller's list; no fake editor screenshot, watermarks or arbitrary extra items. Keep distinction between shared object and distinct objects visually unmistakable.
