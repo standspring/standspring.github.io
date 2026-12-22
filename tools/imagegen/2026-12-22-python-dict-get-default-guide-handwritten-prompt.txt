@@ -1,0 +1,5 @@
+INITIAL GENERATION
+Use case: infographic-diagram. Asset type: single landscape 3:2 hero for a finished Korean Python article. Warm off-white paper, black fineliner, teal marker, soft yellow highlighter, clear Korean handwriting and ample margins. Title verbatim "dict.get 기본값은 언제?" Concrete scene: three dictionary filing trays holding configuration cards in a row, same key "retries". Left missing key represented by dotted empty card slot, labelled "키 없음"; center real card with "None"; right real card with "0". Below each put a separate output slip for dict.get("retries", 3): left "반환값 3", center "반환값 None", right "반환값 0". The defaults do NOT get inserted into original trays. Short footer rule verbatim "키가 없을 때만 기본값". Small caution bottom corner "0 or 3 → 3". No other sentences, no fake UI, no watermark, no wrong arrows or cropped letters. Make existing None distinct from missing card.
+
+TARGETED EDIT
+undefined
