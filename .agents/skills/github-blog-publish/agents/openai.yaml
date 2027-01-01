@@ -1,0 +1,4 @@
+interface:
+  display_name: "그림과 함께 쓰고 배포하는 블로그"
+  short_description: "주제 조사, 본문 그림, 손그림 대표 이미지부터 GitHub 배포까지"
+  default_prompt: "$github-blog-publish 주제에 대한 한국어 블로그 글을 작성하고 본문 그림과 손그림 대표 이미지를 추가한 뒤 GitHub Pages에 배포해줘."
